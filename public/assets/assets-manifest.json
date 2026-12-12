@@ -1,0 +1,33 @@
+{
+  "note": "No photographs could be downloaded when this project was generated (no network access). Add the files below to public/assets/. Until then the site shows labelled placeholders instead of images. Use real photographs only (Unsplash, Pexels), not AI-generated images. Check each licence page before use.",
+  "sources": ["https://unsplash.com", "https://www.pexels.com"],
+  "recommended": "JPG, 1920px wide for full-bleed images, 1200px for others, under 300 KB each (compress with squoosh.app).",
+  "assets": [
+    ["hero-gym-interior.jpg", "hero", "luxury gym interior, dramatic lighting (also the no-WebGL fallback)"],
+    ["story-architecture.jpg", "story", "architectural interior, concrete/stone, premium"],
+    ["equipment-detail.jpg", "equipment", "close-up barbells and plates"],
+    ["cta-banner.jpg", "cta", "wide gym photo"],
+    ["strength-conditioning.jpg", "strength", "athlete lifting barbell"],
+    ["personal-training.jpg", "personal", "trainer coaching a client"],
+    ["functional-fitness.jpg", "functional", "functional training, kettlebells or sled"],
+    ["hypertrophy.jpg", "hypertrophy", "dumbbell training"],
+    ["athletic-performance.jpg", "athletic", "sprint or power training"],
+    ["weight-management.jpg", "weight", "beginner training session"],
+    ["group-training.jpg", "group", "group class"],
+    ["mobility-recovery.jpg", "mobility", "stretching or recovery"],
+    ["zone-strength-floor.jpg", "zoneStrength", "strength floor, racks"],
+    ["zone-cardio.jpg", "zoneCardio", "cardio machines"],
+    ["zone-functional.jpg", "zoneFunctional", "functional training area"],
+    ["zone-pt-studio.jpg", "zonePT", "personal training studio"],
+    ["zone-recovery.jpg", "zoneRecovery", "recovery area"],
+    ["zone-group-studio.jpg", "zoneGroup", "group studio"],
+    ["zone-lockers.jpg", "zoneLockers", "locker room"],
+    ["coach-a.jpg", "coachA", "trainer portrait (stock, demo only)"],
+    ["coach-b.jpg", "coachB", "trainer portrait (stock, demo only)"],
+    ["coach-c.jpg", "coachC", "trainer portrait (stock, demo only)"],
+    ["journey-1.jpg", "journey1", "illustrative training photo (not a real member)"],
+    ["journey-2.jpg", "journey2", "illustrative training photo (not a real member)"],
+    ["journey-3.jpg", "journey3", "illustrative training photo (not a real member)"]
+  ],
+  "columns": ["filename in public/assets", "key in src/data/gymConfig.js images{}", "subject"]
+}
